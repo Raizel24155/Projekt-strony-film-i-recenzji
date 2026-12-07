@@ -121,7 +121,6 @@ C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i 
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\scopedcss\bundle\Strona filmów i seriali.styles.css
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\scopedcss\projectbundle\Strona filmów i seriali.bundle.scp.css
-C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\3qixlupxht-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\p4fzc052ap-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\0gi9ws4sal-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\xtjf3knymy-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -301,3 +300,8 @@ C:\Users\Komputer\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów
 C:\Users\Komputer\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\esjex4j5yw-{0}-remb8u18iu-remb8u18iu.gz
 C:\Users\Komputer\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\wh5wlz5cfn-{0}-5agtmohdbu-5agtmohdbu.gz
 C:\Users\Komputer\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\zfjgp1k8w6-{0}-utuhpxcaxg-utuhpxcaxg.gz
+C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\wh5wlz5cfn-{0}-5agtmohdbu-5agtmohdbu.gz
+C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\esjex4j5yw-{0}-remb8u18iu-remb8u18iu.gz
+C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\zfjgp1k8w6-{0}-utuhpxcaxg-utuhpxcaxg.gz
+C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\2k5pt3xerj-{0}-8347q3gszj-8347q3gszj.gz
+C:\Users\damia\Documents\GitHub\Projekt-strony-film-i-recenzji\Strona filmów i seriali\Strona filmów i seriali\obj\Debug\net10.0\compressed\3qixlupxht-{0}-uqrq0z7wc3-uqrq0z7wc3.gz
