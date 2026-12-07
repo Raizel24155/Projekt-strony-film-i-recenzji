@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Strona filmów i seriali")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c017ef08eb8e1d31006800e0d46d0c9a977d1f18")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74d0aaf2649879b66727cf719e028e2fa43d45cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Strona filmów i seriali")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Strona filmów i seriali")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

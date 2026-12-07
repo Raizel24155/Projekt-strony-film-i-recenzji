@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|c:\\users\\damia\\documents\\github\\projekt-strony-film-i-recenzji\\strona film\u00F3w i seriali\\strona film\u00F3w i seriali\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|solutionrelative:strona film\u00F3w i seriali\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|c:\\users\\damia\\documents\\github\\projekt-strony-film-i-recenzji\\strona film\u00F3w i seriali\\strona film\u00F3w i seriali\\pages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|solutionrelative:strona film\u00F3w i seriali\\pages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -53,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|c:\\users\\damia\\documents\\github\\projekt-strony-film-i-recenzji\\strona film\u00F3w i seriali\\strona film\u00F3w i seriali\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|solutionrelative:strona film\u00F3w i seriali\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|c:\\users\\damia\\documents\\github\\projekt-strony-film-i-recenzji\\strona film\u00F3w i seriali\\strona film\u00F3w i seriali\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|solutionrelative:strona film\u00F3w i seriali\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{80A9F153-9A82-7269-21D2-B8269A0B4B41}|Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali.csproj|c:\\users\\damia\\documents\\github\\projekt-strony-film-i-recenzji\\strona film\u00F3w i seriali\\strona film\u00F3w i seriali\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -118,7 +118,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 26,
           "Children": [
             {
               "$type": "Bookmark",
@@ -130,7 +130,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "account.css",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\wwwroot\\css\\account.css",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\wwwroot\\css\\account.css",
@@ -138,12 +138,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\wwwroot\\css\\account.css",
               "ViewState": "AgIAAAwBAAAAAAAAAAAgwCYBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-10T20:22:38.862Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T20:22:38.862Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Account.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Account.cshtml.cs",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Account.cshtml.cs",
@@ -151,8 +150,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Account.cshtml.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAkwCMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T20:21:39.028Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T20:21:39.028Z"
             },
             {
               "$type": "Document",
@@ -176,8 +174,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Models\\Review.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T20:16:47.436Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T20:16:47.436Z"
             },
             {
               "$type": "Document",
@@ -205,20 +202,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Details.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Details.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Details.cshtml",
               "ToolTip": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Details.cshtml",
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Details.cshtml",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAnwIMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAnwIUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-10T20:10:22.979Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "CatalogData.cs",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Data\\CatalogData.cs",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Data\\CatalogData.cs",
@@ -226,12 +223,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Data\\CatalogData.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T20:03:16.497Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T20:03:16.497Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "CatalogItem.cs",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Models\\CatalogItem.cs",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Models\\CatalogItem.cs",
@@ -239,8 +235,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Models\\CatalogItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T20:02:11.689Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T20:02:11.689Z"
             },
             {
               "$type": "Document",
@@ -256,7 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "catalog.css",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\wwwroot\\css\\catalog.css",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\wwwroot\\css\\catalog.css",
@@ -264,12 +259,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\wwwroot\\css\\catalog.css",
               "ViewState": "AgIAAJcAAAAAAAAAAAAwwK0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-10T19:46:10.278Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T19:46:10.278Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Film.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Film.cshtml.cs",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Film.cshtml.cs",
@@ -277,8 +271,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Film.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T19:44:17.234Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T19:44:17.234Z"
             },
             {
               "$type": "Document",
@@ -290,12 +283,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Login.cshtml.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAAwwBMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T19:22:05.881Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T19:22:05.881Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Index.cshtml.cs",
@@ -303,8 +295,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Index.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T19:18:25.111Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T19:18:25.111Z"
             },
             {
               "$type": "Document",
@@ -316,8 +307,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\wwwroot\\css\\login.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAANwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-10T19:17:49.78Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T19:17:49.78Z"
             },
             {
               "$type": "Document",
@@ -329,8 +319,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAowBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-10T18:55:16.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T18:55:16.6Z"
             },
             {
               "$type": "Document",
@@ -358,7 +347,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Index.cshtml",
@@ -366,8 +355,7 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Index.cshtml",
               "ViewState": "AgIAAF0AAAAAAAAAAAAAACwAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-10T18:43:12.494Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-10T18:43:12.494Z"
             },
             {
               "$type": "Document",
@@ -379,12 +367,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Account.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-25T18:50:02.807Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-25T18:50:02.807Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Search.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Search.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Search.cshtml",
@@ -392,12 +379,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Search.cshtml",
               "ViewState": "AgIAAA4AAAAAAAAAAAAYwBoAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-25T18:49:48.1Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-25T18:49:48.1Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Episode.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Episode.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Episode.cshtml",
@@ -405,12 +391,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Episode.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-25T18:49:38.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-25T18:49:38.413Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Series.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Series.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Series.cshtml",
@@ -418,12 +403,11 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Series.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-25T18:49:20.821Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-25T18:49:20.821Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Film.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Film.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Film.cshtml",
@@ -431,18 +415,17 @@
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Film.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-25T18:49:03.152Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-25T18:49:03.152Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 0,
               "Title": "Login.cshtml",
               "DocumentMoniker": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Login.cshtml",
               "RelativeDocumentMoniker": "Strona film\u00F3w i seriali\\Pages\\Login.cshtml",
               "ToolTip": "C:\\Users\\damia\\Documents\\GitHub\\Projekt-strony-film-i-recenzji\\Strona film\u00F3w i seriali\\Strona film\u00F3w i seriali\\Pages\\Login.cshtml",
               "RelativeToolTip": "Strona film\u00F3w i seriali\\Pages\\Login.cshtml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFwAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-10-25T18:46:58.043Z",
               "EditorCaption": ""
